@@ -1,0 +1,9 @@
+<a class="card order-card mb-2" href="{{href}}"><div class="card-body d-flex align-items-center gap-3">
+  {{> img src=order.commerce.logo}}
+  <div>
+    <span class="badge bg-{{statusClass order.status}}">{{statusLabel order.status}}</span>
+    <span class="text-muted small ms-1">{{date order.createdAt}}</span>
+    <div class="fw-semibold">{{order.commerce.commerceName}}</div>
+    <div class="text-muted small">{{money order.total}} · {{len order.items}} producto(s)</div>
+  </div>
+</div></a>

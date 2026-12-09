@@ -1,0 +1,8 @@
+<div class="row justify-content-center"><div class="col-md-5"><div class="card"><div class="card-body p-4">
+  <h3 class="mb-3">Restablecer contraseña</h3>
+  <p class="text-muted">Escribe tu correo o nombre de usuario y te enviaremos un enlace.</p>
+  <form method="post" action="/auth/forgot-password">
+    {{> field name="userNameOrEmail" label="Correo o nombre de usuario" value=old.userNameOrEmail}}
+    <div class="d-flex gap-2"><a href="/auth/login" class="btn btn-outline-secondary">Volver</a><button class="btn btn-primary" type="submit">Enviar enlace</button></div>
+  </form>
+</div></div></div></div>

@@ -1,0 +1,9 @@
+<div class="card mx-auto" style="max-width:540px"><div class="card-body text-center p-4">
+  <i class="bi bi-exclamation-triangle text-warning display-5"></i>
+  <h4 class="mt-2">{{message}}</h4>
+  {{#if detail}}<p class="text-muted">{{detail}}</p>{{/if}}
+  <form method="post" action="{{action}}" class="d-flex justify-content-center gap-2 mt-3">
+    <a href="{{cancelUrl}}" class="btn btn-outline-secondary">Cancelar</a>
+    <button class="btn btn-primary" type="submit">Aceptar</button>
+  </form>
+</div></div>

@@ -1,0 +1,21 @@
+<div class="row justify-content-center"><div class="col-md-7"><div class="card"><div class="card-body p-4">
+  <h3 class="mb-3">Registro de cliente / delivery</h3>
+  <form method="post" action="/auth/register" enctype="multipart/form-data">
+    <div class="row">
+      <div class="col-md-6">{{> field name="firstName" label="Nombre" value=old.firstName}}</div>
+      <div class="col-md-6">{{> field name="lastName" label="Apellido" value=old.lastName}}</div>
+      <div class="col-md-6">{{> field name="phone" label="Teléfono" value=old.phone}}</div>
+      <div class="col-md-6">{{> field name="email" label="Correo" type="email" value=old.email}}</div>
+      <div class="col-md-6">{{> field name="userName" label="Nombre de usuario" value=old.userName}}</div>
+      <div class="col-md-6 mb-3"><label class="form-label" for="role">Registrarme como</label>
+        <select class="form-select" id="role" name="role" required>
+          <option value="Client" {{selected old.role "Client"}}>Cliente</option>
+          <option value="Delivery" {{selected old.role "Delivery"}}>Delivery</option>
+        </select></div>
+      <div class="col-md-6">{{> field name="password" label="Contraseña" type="password"}}</div>
+      <div class="col-md-6">{{> field name="confirmPassword" label="Confirmar contraseña" type="password"}}</div>
+    </div>
+    {{> filefield name="profileImage" label="Foto de perfil"}}
+    <div class="d-flex gap-2"><a href="/auth/login" class="btn btn-outline-secondary">Volver</a><button class="btn btn-primary" type="submit">Registrarme</button></div>
+  </form>
+</div></div></div></div>

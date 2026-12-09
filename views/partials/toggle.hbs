@@ -1,0 +1,3 @@
+<form method="post" action="/admin/users/{{id}}/toggle" {{#unless active}}{{else}}onsubmit="return confirm('¿Está seguro que desea inactivar este usuario?')"{{/unless}}>
+  <button class="btn btn-sm {{#if active}}btn-outline-danger{{else}}btn-outline-success{{/if}}">{{#if active}}Inactivar{{else}}Activar{{/if}}</button>
+</form>

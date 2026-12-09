@@ -1,0 +1,6 @@
+<a href="{{backUrl}}" class="btn btn-outline-secondary btn-sm mb-3"><i class="bi bi-arrow-left"></i> Volver</a>
+{{> order-header}}
+{{> order-items}}
+{{#if canAssign}}
+<form method="post" action="/commerce/orders/{{order._id}}/assign-delivery"><button class="btn btn-primary w-100">Asignar delivery</button></form>
+{{/if}}

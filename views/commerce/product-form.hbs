@@ -1,0 +1,15 @@
+<div class="row justify-content-center"><div class="col-md-6"><div class="card"><div class="card-body p-4">
+  <h3 class="mb-3">{{title}}</h3>
+  <form method="post" action="{{action}}" enctype="multipart/form-data">
+    {{> field name="name" label="Nombre del producto" value=item.name}}
+    {{> field name="description" label="Descripción" value=item.description}}
+    {{> field name="price" label="Precio" type="number" step="0.01" min="0.01" value=item.price}}
+    {{> filefield name="image" label="Foto del producto" current=item.image optional=item._id}}
+    <div class="mb-3"><label class="form-label" for="categoryId">Categoría</label>
+      <select class="form-select" id="categoryId" name="categoryId" required>
+        <option value="">Selecciona...</option>
+        {{#each categories}}<option value="{{_id}}" {{selected _id @root.item.category}}>{{name}}</option>{{/each}}
+      </select></div>
+    <div class="d-flex gap-2"><a href="/commerce/products" class="btn btn-outline-secondary">Volver</a><button class="btn btn-primary" type="submit">Guardar</button></div>
+  </form>
+</div></div></div></div>

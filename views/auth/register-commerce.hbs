@@ -1,0 +1,22 @@
+<div class="row justify-content-center"><div class="col-md-7"><div class="card"><div class="card-body p-4">
+  <h3 class="mb-3">Registro de comercio</h3>
+  <form method="post" action="/auth/register-commerce" enctype="multipart/form-data">
+    <div class="row">
+      <div class="col-md-6">{{> field name="commerceName" label="Nombre del comercio" value=old.commerceName}}</div>
+      <div class="col-md-6">{{> field name="phone" label="Teléfono" value=old.phone}}</div>
+      <div class="col-md-6">{{> field name="email" label="Correo" type="email" value=old.email}}</div>
+      <div class="col-md-6">{{> field name="userName" label="Nombre de usuario" value=old.userName}}</div>
+      <div class="col-md-6">{{> field name="openingTime" label="Hora de apertura" type="time" value=old.openingTime}}</div>
+      <div class="col-md-6">{{> field name="closingTime" label="Hora de cierre" type="time" value=old.closingTime}}</div>
+      <div class="col-12 mb-3"><label class="form-label" for="commerceType">Tipo de comercio</label>
+        <select class="form-select" id="commerceType" name="commerceType" required>
+          <option value="">Selecciona...</option>
+          {{#each types}}<option value="{{_id}}" {{selected _id @root.old.commerceType}}>{{name}}</option>{{/each}}
+        </select></div>
+      <div class="col-md-6">{{> field name="password" label="Contraseña" type="password"}}</div>
+      <div class="col-md-6">{{> field name="confirmPassword" label="Confirmar contraseña" type="password"}}</div>
+    </div>
+    {{> filefield name="logo" label="Logo del comercio"}}
+    <div class="d-flex gap-2"><a href="/auth/login" class="btn btn-outline-secondary">Volver</a><button class="btn btn-primary" type="submit">Registrar comercio</button></div>
+  </form>
+</div></div></div></div>

@@ -1,0 +1,36 @@
+<a href="/client/commerces/{{commerce.commerceType}}" class="btn btn-outline-secondary btn-sm mb-3"><i class="bi bi-arrow-left"></i> Volver a comercios</a>
+<div class="d-flex align-items-center gap-3 mb-3">{{> img src=commerce.logo}}<h3 class="mb-0">{{commerce.commerceName}}</h3></div>
+<div class="row g-4">
+  <div class="col-lg-8">
+    {{#each groups}}
+      <h5 class="mt-3">{{category.name}}</h5>
+      <div class="row g-3">
+      {{#each products}}
+        <div class="col-md-6"><div class="card h-100"><div class="card-body d-flex gap-3">
+          <div class="flex-grow-1">
+            <div class="fw-semibold">{{name}}</div>
+            <div class="small text-muted">{{description}}</div>
+            <div class="mt-2 d-flex align-items-center gap-2"><strong>{{money price}}</strong>
+              {{#unless inCart}}<form method="post" action="/client/cart/add/{{_id}}"><button class="btn btn-primary btn-sm">Agregar</button></form>{{/unless}}
+            </div>
+          </div>
+          {{#if image}}<img src="{{image}}" class="thumb-lg" alt="">{{/if}}
+        </div></div></div>
+      {{/each}}
+      </div>
+    {{else}}<p class="text-muted">Este comercio aún no tiene productos.</p>{{/each}}
+  </div>
+  <div class="col-lg-4"><div class="card sticky-side"><div class="card-body">
+    <h5>Mi pedido</h5>
+    {{#if hasItems}}
+      {{#each cartItems}}
+      <div class="d-flex align-items-center gap-2 py-1">
+        <span class="flex-grow-1">{{name}}</span><span>{{money price}}</span>
+        <form method="post" action="/client/cart/remove/{{_id}}"><button class="btn btn-sm btn-outline-danger" title="Quitar"><i class="bi bi-x"></i></button></form>
+      </div>
+      {{/each}}
+      <hr><div class="d-flex justify-content-between"><span>Subtotal</span><strong>{{money subtotal}}</strong></div>
+      <a href="/client/checkout" class="btn btn-primary w-100 mt-3">Continuar</a>
+    {{else}}<p class="text-muted text-center my-4"><i class="bi bi-search d-block fs-1"></i>Tu pedido está vacío</p>{{/if}}
+  </div></div></div>
+</div>

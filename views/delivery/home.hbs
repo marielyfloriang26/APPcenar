@@ -1,0 +1,3 @@
+<div class="d-flex justify-content-between align-items-center mb-3"><h3 class="mb-0">Pedidos asignados</h3>
+  <span class="badge bg-{{#if isBusy}}danger{{else}}success{{/if}}">{{#if isBusy}}Ocupado{{else}}Disponible{{/if}}</span></div>
+{{#each orders}}{{> order-row order=this href=(concat "/delivery/orders/" _id)}}{{else}}<p class="text-muted">No tienes pedidos asignados.</p>{{/each}}

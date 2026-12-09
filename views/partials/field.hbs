@@ -1,0 +1,4 @@
+<div class="mb-3">
+  <label class="form-label" for="{{name}}">{{label}}</label>
+  <input class="form-control" id="{{name}}" name="{{name}}" type="{{#if type}}{{type}}{{else}}text{{/if}}" value="{{value}}"{{#if step}} step="{{step}}"{{/if}}{{#if min}} min="{{min}}"{{/if}}{{#unless optional}} required{{/unless}}{{#if placeholder}} placeholder="{{placeholder}}"{{/if}}>
+</div>

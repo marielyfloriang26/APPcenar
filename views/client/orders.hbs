@@ -1,0 +1,2 @@
+<h3 class="mb-3">Mis pedidos</h3>
+{{#each orders}}{{> order-row order=this href=(concat "/client/orders/" _id)}}{{else}}<p class="text-muted">Aún no has realizado pedidos.</p>{{/each}}

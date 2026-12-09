@@ -1,0 +1,15 @@
+<div class="row justify-content-center"><div class="col-md-5">
+<div class="card"><div class="card-body p-4">
+  <h3 class="mb-3 text-center">Iniciar sesión</h3>
+  <form method="post" action="/auth/login" novalidate>
+    {{> field name="userNameOrEmail" label="Correo o nombre de usuario" value=old.userNameOrEmail}}
+    {{> field name="password" label="Contraseña" type="password"}}
+    <button class="btn btn-primary w-100" type="submit">Iniciar sesión</button>
+  </form>
+  <hr>
+  <div class="d-grid gap-2">
+    <a class="btn btn-outline-primary" href="/auth/register">Registrarme como cliente o delivery</a>
+    <a class="btn btn-outline-primary" href="/auth/register-commerce">Registrar mi comercio</a>
+    <a class="btn btn-link" href="/auth/forgot-password">¿Olvidaste tu contraseña?</a>
+  </div>
+</div></div></div></div>

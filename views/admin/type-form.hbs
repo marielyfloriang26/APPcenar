@@ -1,0 +1,9 @@
+<div class="row justify-content-center"><div class="col-md-6"><div class="card"><div class="card-body p-4">
+  <h3 class="mb-3">{{title}}</h3>
+  <form method="post" action="{{action}}" enctype="multipart/form-data">
+    {{> field name="name" label="Nombre del tipo" value=item.name}}
+    {{> field name="description" label="Descripción" value=item.description}}
+    {{> filefield name="icon" label="Icono del tipo" current=item.icon optional=item._id}}
+    <div class="d-flex gap-2"><a href="/admin/types" class="btn btn-outline-secondary">Volver</a><button class="btn btn-primary" type="submit">Guardar</button></div>
+  </form>
+</div></div></div></div>

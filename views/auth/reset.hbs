@@ -1,0 +1,9 @@
+<div class="row justify-content-center"><div class="col-md-5"><div class="card"><div class="card-body p-4">
+  <h3 class="mb-3">Nueva contraseña</h3>
+  <form method="post" action="/auth/reset-password">
+    <input type="hidden" name="token" value="{{token}}">
+    {{> field name="password" label="Contraseña" type="password"}}
+    {{> field name="confirmPassword" label="Confirmar contraseña" type="password"}}
+    <button class="btn btn-primary" type="submit">Guardar nueva contraseña</button>
+  </form>
+</div></div></div></div>

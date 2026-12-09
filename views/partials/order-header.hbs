@@ -1,0 +1,6 @@
+<div class="text-center mb-4">
+  {{#if order.commerce.logo}}<img src="{{order.commerce.logo}}" class="thumb-lg mb-2" alt="">{{/if}}
+  <h3 class="mb-1">{{order.commerce.commerceName}}</h3>
+  <span class="badge bg-{{statusClass order.status}}">{{statusLabel order.status}}</span>
+  <div class="text-muted small mt-1">{{date order.createdAt}}</div>
+</div>

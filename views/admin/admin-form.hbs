@@ -1,0 +1,16 @@
+<div class="row justify-content-center"><div class="col-md-7"><div class="card"><div class="card-body p-4">
+  <h3 class="mb-3">{{title}}</h3>
+  <form method="post" action="{{action}}">
+    <div class="row">
+      <div class="col-md-6">{{> field name="firstName" label="Nombre" value=item.firstName}}</div>
+      <div class="col-md-6">{{> field name="lastName" label="Apellido" value=item.lastName}}</div>
+      <div class="col-md-6">{{> field name="cedula" label="Cédula" value=item.cedula}}</div>
+      <div class="col-md-6">{{> field name="email" label="Correo" type="email" value=item.email}}</div>
+      <div class="col-md-12">{{> field name="userName" label="Usuario" value=item.userName}}</div>
+      <div class="col-md-6">{{> field name="password" label="Contraseña" type="password" optional=item._id}}</div>
+      <div class="col-md-6">{{> field name="confirmPassword" label="Confirmar contraseña" type="password" optional=item._id}}</div>
+    </div>
+    {{#if item._id}}<div class="form-text mb-3">Deja la contraseña en blanco para conservar la actual.</div>{{/if}}
+    <div class="d-flex gap-2"><a href="/admin/admins" class="btn btn-outline-secondary">Volver</a><button class="btn btn-primary" type="submit">Guardar</button></div>
+  </form>
+</div></div></div></div>

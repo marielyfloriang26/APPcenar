@@ -1,0 +1,6 @@
+<div class="mb-3">
+  <label class="form-label" for="{{name}}">{{label}}</label>
+  {{#if current}}<div class="mb-2"><img src="{{current}}" class="thumb-lg" alt="Actual"></div>{{/if}}
+  <input class="form-control" type="file" id="{{name}}" name="{{name}}" accept="image/png,image/jpeg,image/gif,image/webp"{{#unless optional}}{{#unless current}} required{{/unless}}{{/unless}}>
+  {{#if optional}}<div class="form-text">Opcional. Máx. 5 MB.</div>{{/if}}
+</div>

@@ -1,0 +1,8 @@
+<div class="row justify-content-center"><div class="col-md-6"><div class="card"><div class="card-body p-4">
+  <h3 class="mb-3">{{title}}</h3>
+  <form method="post" action="{{action}}">
+    {{> field name="name" label="Nombre de la categoría" value=item.name}}
+    {{> field name="description" label="Descripción" value=item.description}}
+    <div class="d-flex gap-2"><a href="/commerce/categories" class="btn btn-outline-secondary">Volver</a><button class="btn btn-primary" type="submit">Guardar</button></div>
+  </form>
+</div></div></div></div>

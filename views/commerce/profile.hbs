@@ -1,0 +1,11 @@
+<div class="row justify-content-center"><div class="col-md-6"><div class="card"><div class="card-body p-4">
+  <h3 class="mb-3">Perfil del comercio</h3>
+  <form method="post" action="/commerce/profile" enctype="multipart/form-data">
+    {{> filefield name="logo" label="Logo del comercio" current=profile.logo optional=true}}
+    {{> field name="openingTime" label="Hora de apertura" type="time" value=profile.openingTime}}
+    {{> field name="closingTime" label="Hora de cierre" type="time" value=profile.closingTime}}
+    {{> field name="phone" label="Teléfono" value=profile.phone}}
+    {{> field name="email" label="Correo" type="email" value=profile.email}}
+    <div class="d-flex gap-2"><a href="/commerce/home" class="btn btn-outline-secondary">Volver</a><button class="btn btn-primary" type="submit">Guardar</button></div>
+  </form>
+</div></div></div></div>

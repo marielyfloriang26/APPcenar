@@ -1,0 +1,41 @@
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+  <div class="container">
+    <a class="navbar-brand" href="/">AppCenar</a>
+    {{#if authUser}}
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav me-auto">
+        {{#if (eq authUser.role "Client")}}
+          <li class="nav-item"><a class="nav-link" href="/client/home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="/client/profile">Mi perfil</a></li>
+          <li class="nav-item"><a class="nav-link" href="/client/orders">Mis pedidos</a></li>
+          <li class="nav-item"><a class="nav-link" href="/client/addresses">Mis direcciones</a></li>
+          <li class="nav-item"><a class="nav-link" href="/client/favorites">Mis favoritos</a></li>
+        {{/if}}
+        {{#if (eq authUser.role "Commerce")}}
+          <li class="nav-item"><a class="nav-link" href="/commerce/home">Home del comercio</a></li>
+          <li class="nav-item"><a class="nav-link" href="/commerce/profile">Perfil del comercio</a></li>
+          <li class="nav-item"><a class="nav-link" href="/commerce/categories">Categorías</a></li>
+          <li class="nav-item"><a class="nav-link" href="/commerce/products">Productos</a></li>
+        {{/if}}
+        {{#if (eq authUser.role "Delivery")}}
+          <li class="nav-item"><a class="nav-link" href="/delivery/home">Home del delivery</a></li>
+          <li class="nav-item"><a class="nav-link" href="/delivery/profile">Perfil del delivery</a></li>
+        {{/if}}
+        {{#if (eq authUser.role "Admin")}}
+          <li class="nav-item"><a class="nav-link" href="/admin/home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="/admin/clients">Clientes</a></li>
+          <li class="nav-item"><a class="nav-link" href="/admin/deliveries">Delivery</a></li>
+          <li class="nav-item"><a class="nav-link" href="/admin/commerces">Comercios</a></li>
+          <li class="nav-item"><a class="nav-link" href="/admin/config">Configuración</a></li>
+          <li class="nav-item"><a class="nav-link" href="/admin/admins">Administradores</a></li>
+          <li class="nav-item"><a class="nav-link" href="/admin/types">Tipos de comercio</a></li>
+        {{/if}}
+      </ul>
+      <form method="post" action="/auth/logout" class="d-flex">
+        <button class="btn btn-light btn-sm" type="submit"><i class="bi bi-box-arrow-right"></i> Cerrar sesión</button>
+      </form>
+    </div>
+    {{/if}}
+  </div>
+</nav>

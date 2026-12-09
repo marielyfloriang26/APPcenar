@@ -1,0 +1,5 @@
+<h3 class="mb-3">Comercios</h3>
+<div class="card"><div class="table-responsive"><table class="table align-middle mb-0">
+<thead><tr><th>Logo</th><th>Comercio</th><th>Pedidos</th><th>Teléfono</th><th>Apertura</th><th>Cierre</th><th>Correo</th><th>Estado</th><th></th></tr></thead>
+<tbody>{{#each users}}<tr><td>{{> img src=logo}}</td><td>{{commerceName}}</td><td>{{orderCount}}</td><td>{{phone}}</td><td>{{openingTime}}</td><td>{{closingTime}}</td><td>{{email}}</td><td>{{> status-badge active=isActive}}</td><td>{{> toggle id=_id active=isActive}}</td></tr>
+{{else}}<tr><td colspan="9" class="text-muted text-center">Sin comercios.</td></tr>{{/each}}</tbody></table></div></div>

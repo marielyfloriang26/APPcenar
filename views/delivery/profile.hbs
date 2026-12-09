@@ -1,0 +1,10 @@
+<div class="row justify-content-center"><div class="col-md-6"><div class="card"><div class="card-body p-4">
+  <h3 class="mb-3">Perfil del delivery</h3>
+  <form method="post" action="/delivery/profile" enctype="multipart/form-data">
+    {{> field name="firstName" label="Nombre" value=profile.firstName}}
+    {{> field name="lastName" label="Apellido" value=profile.lastName}}
+    {{> field name="phone" label="Teléfono" value=profile.phone}}
+    {{> filefield name="profileImage" label="Foto de usuario" current=profile.profileImage optional=true}}
+    <div class="d-flex gap-2"><a href="/delivery/home" class="btn btn-outline-secondary">Volver</a><button class="btn btn-primary" type="submit">Guardar</button></div>
+  </form>
+</div></div></div></div>

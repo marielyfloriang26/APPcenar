@@ -1,0 +1,17 @@
+:root { --bs-primary: #e6004c; --bs-primary-rgb: 230,0,76; --bs-link-color: #e6004c; --bs-link-hover-color: #b8003c; }
+body { background: #f6f6f8; }
+.btn-primary { --bs-btn-bg: #e6004c; --bs-btn-border-color: #e6004c; --bs-btn-hover-bg: #b8003c; --bs-btn-hover-border-color: #b8003c; --bs-btn-active-bg: #b8003c; --bs-btn-disabled-bg: #e6004c; --bs-btn-disabled-border-color: #e6004c; }
+.btn-outline-primary { --bs-btn-color: #e6004c; --bs-btn-border-color: #e6004c; --bs-btn-hover-bg: #e6004c; --bs-btn-hover-border-color: #e6004c; --bs-btn-active-bg: #e6004c; }
+.navbar-brand { font-weight: 800; letter-spacing: -.5px; }
+.card { border: 0; box-shadow: 0 1px 4px rgba(0,0,0,.08); border-radius: .75rem; }
+.type-card { transition: transform .15s; text-decoration: none; color: inherit; }
+.type-card:hover { transform: translateY(-3px); }
+.type-card img { height: 64px; width: 64px; object-fit: contain; }
+.thumb { width: 56px; height: 56px; object-fit: cover; border-radius: .5rem; background: #eee; }
+.thumb-lg { width: 110px; height: 110px; object-fit: cover; border-radius: .75rem; background: #eee; }
+.ph { width: 56px; height: 56px; border-radius: .5rem; background: #eee; display: flex; align-items: center; justify-content: center; color: #999; font-size: 1.4rem; flex-shrink: 0; }
+.heart { border: 0; background: none; font-size: 1.3rem; color: #e6004c; line-height: 1; }
+.order-card { text-decoration: none; color: inherit; display: block; }
+.order-card:hover { background: #fcfcfc; }
+.sticky-side { position: sticky; top: 1rem; }
+.stat { font-size: 2rem; font-weight: 800; }

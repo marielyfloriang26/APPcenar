@@ -1,0 +1,10 @@
+<a href="{{backUrl}}" class="btn btn-outline-secondary btn-sm mb-3"><i class="bi bi-arrow-left"></i> Volver</a>
+{{> order-header}}
+{{#if canComplete}}
+<form method="post" action="/delivery/orders/{{order._id}}/complete"><button class="btn btn-primary w-100 mb-3">Completar pedido</button></form>
+{{/if}}
+{{> order-items}}
+{{#if showAddress}}
+<div class="card mb-3"><div class="card-body"><i class="bi bi-geo-alt text-primary"></i> <strong>Dirección de entrega</strong>
+  <div>{{order.addressName}} — {{order.addressDescription}}</div></div></div>
+{{/if}}

@@ -1,0 +1,5 @@
+<h3 class="mb-3">Clientes</h3>
+<div class="card"><div class="table-responsive"><table class="table align-middle mb-0">
+<thead><tr><th>Nombre</th><th>Apellido</th><th>Pedidos</th><th>Teléfono</th><th>Correo</th><th>Estado</th><th></th></tr></thead>
+<tbody>{{#each users}}<tr><td>{{firstName}}</td><td>{{lastName}}</td><td>{{orderCount}}</td><td>{{phone}}</td><td>{{email}}</td><td>{{> status-badge active=isActive}}</td><td>{{> toggle id=_id active=isActive}}</td></tr>
+{{else}}<tr><td colspan="7" class="text-muted text-center">Sin clientes.</td></tr>{{/each}}</tbody></table></div></div>

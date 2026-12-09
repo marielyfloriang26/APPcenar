@@ -1,0 +1,11 @@
+<h3 class="mb-3">Hola. ¿Qué vas a pedir hoy?</h3>
+<div class="row g-3">
+  {{#each types}}
+  <div class="col-6 col-md-3 col-lg-2">
+    <a class="card type-card h-100 text-center" href="/client/commerces/{{_id}}"><div class="card-body">
+      {{#if icon}}<img src="{{icon}}" alt="">{{else}}<i class="bi bi-shop display-5"></i>{{/if}}
+      <div class="fw-semibold mt-2">{{name}}</div>
+    </div></a>
+  </div>
+  {{else}}<p class="text-muted">Aún no hay tipos de comercio creados.</p>{{/each}}
+</div>

@@ -1,0 +1,9 @@
+<div class="d-flex justify-content-between align-items-center mb-3"><h3 class="mb-0">Tipos de comercio</h3><a href="/admin/types/new" class="btn btn-primary"><i class="bi bi-plus-lg"></i> Tipo</a></div>
+{{#each types}}
+<div class="card mb-2"><div class="card-body d-flex align-items-center gap-3">
+  {{> img src=icon}}
+  <div class="flex-grow-1"><strong>{{name}}</strong> <span class="badge bg-secondary">{{commerceCount}} comercio(s)</span><div class="text-muted small">{{description}}</div></div>
+  <a class="btn btn-sm btn-outline-primary" href="/admin/types/{{_id}}/edit">Editar</a>
+  <a class="btn btn-sm btn-outline-danger" href="/admin/types/{{_id}}/delete">Eliminar</a>
+</div></div>
+{{else}}<p class="text-muted">No hay tipos de comercio.</p>{{/each}}
